@@ -37,7 +37,7 @@ También desarrollo interfaces web y aplicaciones para Android. En [Kusi](https:
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/luis-cucho/) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/luiscb.once/) &nbsp; · &nbsp; [Mis repositorios](https://github.com/lu11zcb?tab=repositories)
+[Portafolio](https://luis-cucho.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/luis-cucho/) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/luiscb.once/) &nbsp; · &nbsp; [Mis repositorios](https://github.com/lu11zcb?tab=repositories)
 
 [reserva]: https://github.com/lu11zcb/ticketera-qr/blob/03504f1b7b3b191acbeda9269381a4c183d1b1c0/servicio-eventos/src/main/java/pe/entradazo/eventos/evento/ZonaRepositorio.java#L14-L22
 [prueba]: https://github.com/lu11zcb/ticketera-qr/blob/03504f1b7b3b191acbeda9269381a4c183d1b1c0/servicio-eventos/src/test/java/pe/entradazo/eventos/interno/ReservasInternasTest.java#L46-L76
