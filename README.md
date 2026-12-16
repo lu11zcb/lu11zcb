@@ -2,26 +2,45 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="perfil/noche-fija.svg">
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="perfil/hielo-fija.svg">
   <source media="(prefers-color-scheme: dark)" srcset="perfil/noche.svg">
-  <img src="perfil/hielo.svg" width="1200" alt="Luis Cucho · Desarrollador web y Android. Un pingüino con bufanda morada bajo la nieve.">
+  <img src="perfil/hielo.svg" width="1200" alt="Luis Cucho · Diseño y desarrollo de software. Nieve sobre una cordillera y un lago.">
 </picture>
 
-### Lenguajes y herramientas
+## Sobre mí
 
-<table>
-  <tr><td width="170"><strong>Frontend</strong></td><td width="880"><code>TypeScript</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code> React, Angular y Vite</td></tr>
-  <tr><td width="170"><strong>Backend</strong></td><td width="880"><code>Java</code> <code>Python</code> <code>TypeScript</code> Spring Boot, Django REST Framework y Cloudflare Workers</td></tr>
-  <tr><td width="170"><strong>Android</strong></td><td width="880"><code>Kotlin</code> Jetpack Compose y Material 3</td></tr>
-  <tr><td width="170"><strong>Bases de datos</strong></td><td width="880"><code>SQL</code> PostgreSQL, SQLite y Firestore</td></tr>
-  <tr><td width="170"><strong>Pruebas</strong></td><td width="880">JUnit, Testcontainers y Vitest</td></tr>
-  <tr><td width="170"><strong>Herramientas</strong></td><td width="880">Git, GitHub y Docker Compose</td></tr>
-</table>
+Hola, soy **Luis Cucho**. Mi formación es en **Diseño y Desarrollo de Software** y el área que más me gusta es el **backend**.
 
-### Proyectos
+Cuando desarrollé [Entradazo](https://github.com/lu11zcb/ticketera-qr), quise comprobar qué pasaría si 50 personas intentaran comprar la última entrada a la vez. Implementé la reserva con una [operación atómica en PostgreSQL][reserva] y escribí una [prueba de concurrencia][prueba] para verificar que solo una pudiera comprarla.
 
-**Entradazo** · Venta de entradas con [QR de un solo uso](https://github.com/lu11zcb/ticketera-qr/blob/main/docs/recorrido.gif) y [control de aforo](https://github.com/lu11zcb/ticketera-qr/blob/03504f1b7b3b191acbeda9269381a4c183d1b1c0/servicio-eventos/src/test/java/pe/entradazo/eventos/interno/ReservasInternasTest.java#L46-L76).
+También desarrollo interfaces web y aplicaciones para Android. En [Kusi](https://github.com/lu11zcb/Kusi), por ejemplo, los docentes preparan actividades en la web y los alumnos resuelven los juegos en el celular.
 
-**Muebles Aliso** · Una tienda donde puedes [desplegar un sofá cama en 3D](https://github.com/lu11zcb/muebles-aliso-tienda-3d/blob/main/docs/mockups/sofa-cama.gif) y ver cuánto espacio ocupa.
+## Lenguajes y herramientas
 
-**Titular** · Noticias de medios peruanos en Android, con [lectura sin conexión](https://github.com/lu11zcb/titular-noticias-android/blob/main/docs/adr/0003-firestore-fuente-de-verdad.md).
+<img align="right" src="perfil/escritorio.svg" width="39%" alt="Una laptop y un celular sobre el hielo">
 
-[Todos mis repositorios](https://github.com/lu11zcb?tab=repositories) &nbsp; · &nbsp; [Contacto público](https://github.com/lu11zcb/lu11zcb/issues/new)
+**Backend**<br>`Java` `Python` `TypeScript`<br>Spring Boot · Django REST Framework · Cloudflare Workers
+
+**Bases de datos**<br>`SQL`<br>PostgreSQL · SQLite · Firestore
+
+**Frontend**<br>`TypeScript` `JavaScript` `HTML` `CSS`<br>React · Angular · Vite
+
+**Android**<br>`Kotlin`<br>Jetpack Compose · Material 3 · StateFlow
+
+**Pruebas y herramientas**<br>JUnit · Testcontainers · Vitest · Git · GitHub · Docker Compose
+
+## Otros proyectos
+
+**[Muebles Aliso](https://github.com/lu11zcb/muebles-aliso-tienda-3d)** · Una tienda con muebles en 3D. Si el cliente reintenta una compra ya registrada, [el servidor recupera el pedido original][pedido] para evitar duplicarlo.
+
+**[Titular](https://github.com/lu11zcb/titular-noticias-android)** · Un lector de noticias de medios peruanos. Como algunos medios vuelven a colocar notas antiguas en portada, [filtro las noticias por fecha e identificador][noticias].
+
+**[Shalom](https://github.com/lu11zcb/sistema-shalom)** · Un simulador de repartos en Lima. Usé [programación dinámica][rutas] para elegir qué paquetes caben en el camión y en qué orden visitar las paradas.
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/luis-cucho/) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/luiscb.once/) &nbsp; · &nbsp; [Mis repositorios](https://github.com/lu11zcb?tab=repositories)
+
+[reserva]: https://github.com/lu11zcb/ticketera-qr/blob/03504f1b7b3b191acbeda9269381a4c183d1b1c0/servicio-eventos/src/main/java/pe/entradazo/eventos/evento/ZonaRepositorio.java#L14-L22
+[prueba]: https://github.com/lu11zcb/ticketera-qr/blob/03504f1b7b3b191acbeda9269381a4c183d1b1c0/servicio-eventos/src/test/java/pe/entradazo/eventos/interno/ReservasInternasTest.java#L46-L76
+[pedido]: https://github.com/lu11zcb/muebles-aliso-tienda-3d/blob/25fab1e6abda302ec106bf43d7133beb748cc86c/backend/pedidos/servicios.py#L27-L57
+[noticias]: https://github.com/lu11zcb/titular-noticias-android/blob/77d9a033c4099eef8e19a770c2ee3769aa3885bd/worker/src/fuentes/seleccion.ts#L30-L53
+[rutas]: https://github.com/lu11zcb/sistema-shalom/blob/164a4c476ddaff43c0ffe4998ef0ffd39e64d333/docs/adr/003-optimizacion.md
