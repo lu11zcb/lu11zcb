@@ -1,18 +1,27 @@
-## Hola, soy Luis Cucho
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="perfil/noche-fija.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="perfil/hielo-fija.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="perfil/noche.svg">
+  <img src="perfil/hielo.svg" width="1200" alt="Luis Cucho · Desarrollador web y Android. Un pingüino con bufanda morada bajo la nieve.">
+</picture>
 
-Desarrollo APIs con **Java** (Spring Boot) y **Python** (Django). En la web trabajo con **React** y **Angular**. Para Android uso **Kotlin** y Jetpack Compose.
+### Lenguajes y herramientas
 
-### Decisiones técnicas
+<table>
+  <tr><td width="170"><strong>Frontend</strong></td><td width="880"><code>TypeScript</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code> React, Angular y Vite</td></tr>
+  <tr><td width="170"><strong>Backend</strong></td><td width="880"><code>Java</code> <code>Python</code> <code>TypeScript</code> Spring Boot, Django REST Framework y Cloudflare Workers</td></tr>
+  <tr><td width="170"><strong>Android</strong></td><td width="880"><code>Kotlin</code> Jetpack Compose y Material 3</td></tr>
+  <tr><td width="170"><strong>Bases de datos</strong></td><td width="880"><code>SQL</code> PostgreSQL, SQLite y Firestore</td></tr>
+  <tr><td width="170"><strong>Pruebas</strong></td><td width="880">JUnit, Testcontainers y Vitest</td></tr>
+  <tr><td width="170"><strong>Herramientas</strong></td><td width="880">Git, GitHub y Docker Compose</td></tr>
+</table>
 
-**Entradazo** · Para evitar la sobreventa, compruebo y descuento los cupos en una [operación atómica][reserva] de PostgreSQL. En la [prueba de concurrencia][prueba], solo una de 50 solicitudes consigue la última entrada.
+### Proyectos
 
-**Titular** · Las noticias se actualizan en tiempo real. Cuando la app pasa a segundo plano, [pauso la sincronización][titular] para evitar lecturas innecesarias en Firestore.
+**Entradazo** · Venta de entradas con [QR de un solo uso](https://github.com/lu11zcb/ticketera-qr/blob/main/docs/recorrido.gif) y [control de aforo](https://github.com/lu11zcb/ticketera-qr/blob/03504f1b7b3b191acbeda9269381a4c183d1b1c0/servicio-eventos/src/test/java/pe/entradazo/eventos/interno/ReservasInternasTest.java#L46-L76).
 
-**Muebles Aliso** · Guardo la vista y la posición del sofá en la [URL del producto][aliso]. Así puedes compartir un enlace que abre el modelo 3D con el sofá ya desplegado.
+**Muebles Aliso** · Una tienda donde puedes [desplegar un sofá cama en 3D](https://github.com/lu11zcb/muebles-aliso-tienda-3d/blob/main/docs/mockups/sofa-cama.gif) y ver cuánto espacio ocupa.
 
-[Repositorios](https://github.com/lu11zcb?tab=repositories) · [Contacto público](https://github.com/lu11zcb/lu11zcb/issues/new)
+**Titular** · Noticias de medios peruanos en Android, con [lectura sin conexión](https://github.com/lu11zcb/titular-noticias-android/blob/main/docs/adr/0003-firestore-fuente-de-verdad.md).
 
-[reserva]: https://github.com/lu11zcb/ticketera-qr/blob/03504f1b7b3b191acbeda9269381a4c183d1b1c0/servicio-eventos/src/main/java/pe/entradazo/eventos/evento/ZonaRepositorio.java#L14-L22
-[prueba]: https://github.com/lu11zcb/ticketera-qr/blob/03504f1b7b3b191acbeda9269381a4c183d1b1c0/servicio-eventos/src/test/java/pe/entradazo/eventos/interno/ReservasInternasTest.java#L46-L76
-[titular]: https://github.com/lu11zcb/titular-noticias-android/blob/77d9a033c4099eef8e19a770c2ee3769aa3885bd/android/app/src/main/java/com/cucho/titular/datos/RepositorioFirestore.kt#L63-L89
-[aliso]: https://github.com/lu11zcb/muebles-aliso-tienda-3d/blob/25fab1e6abda302ec106bf43d7133beb748cc86c/src/Galeria.jsx#L163-L198
+[Todos mis repositorios](https://github.com/lu11zcb?tab=repositories) &nbsp; · &nbsp; [Contacto público](https://github.com/lu11zcb/lu11zcb/issues/new)
