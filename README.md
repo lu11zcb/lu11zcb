@@ -7,7 +7,7 @@
 
 ## Sobre mí
 
-Soy **Luis Cucho**, desarrollador de software. Hago aplicaciones web y Android y trabajo en las APIs y bases de datos que las sostienen. Uso Java y Python para los servicios, TypeScript para la web y Kotlin para Android.
+Soy **Luis Cucho**, estudiante de **Diseño y Desarrollo de Software**. Desarrollo aplicaciones web y Android y trabajo en las APIs y bases de datos que las sostienen. Uso Java y Python para los servicios, TypeScript para la web y Kotlin para Android.
 
 Mis proyectos abarcan educación, comercio, eventos, noticias y logística. En sus repositorios comparto el código, las instrucciones para ejecutarlos y las decisiones técnicas que documenté durante el desarrollo.
 
@@ -30,6 +30,7 @@ Django&nbsp;REST&nbsp;Framework &nbsp;·&nbsp;
 <img src="perfil/iconos/laravel.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Laravel &nbsp;·&nbsp;
 <img src="perfil/iconos/react.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;React &nbsp;·&nbsp;
 <img src="perfil/iconos/angular.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Angular &nbsp;·&nbsp;
+<img src="perfil/iconos/bootstrap.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Bootstrap &nbsp;·&nbsp;
 <img src="perfil/iconos/jetpackcompose.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Jetpack&nbsp;Compose</p>
 
 <p><strong>Fundamentos web</strong><br>
@@ -40,6 +41,7 @@ Django&nbsp;REST&nbsp;Framework &nbsp;·&nbsp;
 SQL &nbsp;·&nbsp;
 <img src="perfil/iconos/postgresql.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;PostgreSQL &nbsp;·&nbsp;
 <img src="perfil/iconos/sqlite.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;SQLite &nbsp;·&nbsp;
+<img src="perfil/iconos/oracle.svg" alt="" width="27" height="20" align="absmiddle">&nbsp;Oracle&nbsp;Database &nbsp;·&nbsp;
 <img src="perfil/iconos/firebase.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Cloud&nbsp;Firestore</p>
 
 <p><strong>Herramientas y despliegue</strong><br>
