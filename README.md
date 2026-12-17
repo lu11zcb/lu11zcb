@@ -42,12 +42,15 @@ SQL &nbsp;·&nbsp;
 <img src="perfil/iconos/postgresql.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;PostgreSQL &nbsp;·&nbsp;
 <img src="perfil/iconos/sqlite.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;SQLite &nbsp;·&nbsp;
 <img src="perfil/iconos/oracle.svg" alt="" width="27" height="20" align="absmiddle">&nbsp;Oracle&nbsp;Database &nbsp;·&nbsp;
+<img src="perfil/iconos/mongodb.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;MongoDB &nbsp;·&nbsp;
 <img src="perfil/iconos/firebase.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Cloud&nbsp;Firestore</p>
 
 <p><strong>Herramientas y despliegue</strong><br>
 <img src="perfil/iconos/git.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Git &nbsp;·&nbsp;
 <img src="perfil/iconos/docker.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Docker&nbsp;Compose &nbsp;·&nbsp;
-<img src="perfil/iconos/cloudflare.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Cloudflare&nbsp;Workers</p>
+<img src="perfil/iconos/cloudflare.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Cloudflare&nbsp;Workers &nbsp;·&nbsp;
+<img src="perfil/iconos/vercel.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vercel &nbsp;·&nbsp;
+InfinityFree</p>
 
 <p><strong>Pruebas</strong><br>
 <img src="perfil/iconos/junit.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;JUnit &nbsp;·&nbsp;
