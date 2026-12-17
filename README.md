@@ -1,15 +1,15 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="perfil/cordillera-noche-fija.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="perfil/cordillera-hielo-fija.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="perfil/cordillera-noche.svg">
-  <img src="perfil/cordillera-hielo.svg" width="1200" alt="Luis Cucho · APIs, web y Android. Cordillera nevada al fondo.">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="perfil/paisaje-noche-fija.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="perfil/paisaje-hielo-fija.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="perfil/paisaje-noche.svg">
+  <img src="perfil/paisaje-hielo.svg" width="1200" alt="Cae nieve sobre un lago rodeado de montañas en tonos morados.">
 </picture>
 
 ## Sobre mí
 
-Soy **Luis Cucho**, estudiante de **Diseño y Desarrollo de Software**. Desarrollo aplicaciones web y Android y trabajo en las APIs y bases de datos que las sostienen. Uso Java y Python para los servicios, TypeScript para la web y Kotlin para Android.
+Soy **Luis Cucho**, estudiante de **Diseño y Desarrollo de Software** en **TECSUP**. Desarrollo aplicaciones web y Android, desde las APIs y bases de datos hasta las interfaces.
 
-Mis proyectos abarcan educación, comercio, eventos, noticias y logística. En sus repositorios comparto el código, las instrucciones para ejecutarlos y las decisiones técnicas que documenté durante el desarrollo.
+En **La Casa de Quispe** desarrollé y desplegué un sistema de gestión que la crepería usa a diario. Construí los ocho módulos e integré el inventario y las compras con los pedidos de cocina y el cobro en caja. El sistema usa Java, Spring Boot, PostgreSQL y Vue, y está desplegado en Cloudflare.
 
 **[Ver mi portafolio](https://luis-cucho.vercel.app)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/luis-cucho/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/luiscb.once/)
 
@@ -26,10 +26,10 @@ Mis proyectos abarcan educación, comercio, eventos, noticias y logística. En s
 <p><strong>Frameworks y bibliotecas</strong><br>
 <img src="perfil/iconos/spring.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Spring&nbsp;Boot &nbsp;·&nbsp;
 <img src="perfil/iconos/django.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Django &nbsp;·&nbsp;
-Django&nbsp;REST&nbsp;Framework &nbsp;·&nbsp;
-<img src="perfil/iconos/laravel.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Laravel &nbsp;·&nbsp;
+<img src="perfil/iconos/laravel.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Laravel<br>
 <img src="perfil/iconos/react.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;React &nbsp;·&nbsp;
 <img src="perfil/iconos/angular.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Angular &nbsp;·&nbsp;
+<img src="perfil/iconos/vuejs.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vue &nbsp;·&nbsp;
 <img src="perfil/iconos/bootstrap.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Bootstrap &nbsp;·&nbsp;
 <img src="perfil/iconos/jetpackcompose.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Jetpack&nbsp;Compose</p>
 
@@ -51,7 +51,6 @@ SQL &nbsp;·&nbsp;
 
 <p><strong>Pruebas</strong><br>
 <img src="perfil/iconos/junit.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;JUnit &nbsp;·&nbsp;
-Testcontainers &nbsp;·&nbsp;
 <img src="perfil/iconos/vitest.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vitest</p>
 
 ## Proyectos
