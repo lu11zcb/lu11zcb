@@ -5,7 +5,11 @@
   <img src="perfil/cordillera-hielo.svg" width="1200" alt="Luis Cucho · APIs, web y Android. Cordillera nevada al fondo.">
 </picture>
 
-Diseño APIs, modelo bases de datos y desarrollo interfaces para web y Android.
+## Sobre mí
+
+Soy **Luis Cucho**, desarrollador de software. Hago aplicaciones web y Android y trabajo en las APIs y bases de datos que las sostienen. Uso Java y Python para los servicios, TypeScript para la web y Kotlin para Android.
+
+Mis proyectos abarcan educación, comercio, eventos, noticias y logística. En sus repositorios comparto el código, las instrucciones para ejecutarlos y las decisiones técnicas que documenté durante el desarrollo.
 
 **[Ver mi portafolio](https://luis-cucho.vercel.app)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/luis-cucho/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/luiscb.once/)
 
@@ -15,37 +19,39 @@ Diseño APIs, modelo bases de datos y desarrollo interfaces para web y Android.
 <img src="perfil/iconos/java.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Java &nbsp;·&nbsp;
 <img src="perfil/iconos/spring.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Spring&nbsp;Boot &nbsp;·&nbsp;
 <img src="perfil/iconos/python.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Python &nbsp;·&nbsp;
-<img src="perfil/iconos/django.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Django&nbsp;REST &nbsp;·&nbsp;
-<img src="perfil/iconos/cloudflare.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Cloudflare&nbsp;Workers</p>
+<img src="perfil/iconos/django.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Django&nbsp;REST&nbsp;Framework</p>
 
 <p><strong>Frontend</strong><br>
 <img src="perfil/iconos/typescript.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;TypeScript &nbsp;·&nbsp;
 <img src="perfil/iconos/javascript.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;JavaScript &nbsp;·&nbsp;
 <img src="perfil/iconos/react.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;React &nbsp;·&nbsp;
 <img src="perfil/iconos/angular.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Angular &nbsp;·&nbsp;
-<img src="perfil/iconos/vitejs.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vite &nbsp;·&nbsp;
 <img src="perfil/iconos/html5.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;HTML &nbsp;·&nbsp;
 <img src="perfil/iconos/css3.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;CSS</p>
 
-<p><strong>Android</strong><br>
+<p><strong>Desarrollo Android</strong><br>
 <img src="perfil/iconos/kotlin.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Kotlin &nbsp;·&nbsp;
 <img src="perfil/iconos/jetpackcompose.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Jetpack&nbsp;Compose &nbsp;·&nbsp;
 Material 3 · StateFlow</p>
 
-<p><strong>Datos</strong><br>
+<p><strong>Bases de datos</strong><br>
+SQL &nbsp;·&nbsp;
 <img src="perfil/iconos/postgresql.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;PostgreSQL &nbsp;·&nbsp;
 <img src="perfil/iconos/sqlite.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;SQLite &nbsp;·&nbsp;
-<img src="perfil/iconos/firebase.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Firestore &nbsp;·&nbsp;
-SQL</p>
+<img src="perfil/iconos/firebase.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Cloud&nbsp;Firestore</p>
 
-<p><strong>Pruebas y herramientas</strong><br>
+<p><strong>Pruebas</strong><br>
 <img src="perfil/iconos/junit.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;JUnit &nbsp;·&nbsp;
 <img src="perfil/iconos/vitest.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vitest &nbsp;·&nbsp;
-<img src="perfil/iconos/git.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Git &nbsp;·&nbsp;
-<img src="perfil/iconos/docker.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Docker&nbsp;Compose &nbsp;·&nbsp;
 Testcontainers</p>
 
-## Proyectos destacados
+<p><strong>Herramientas y despliegue</strong><br>
+<img src="perfil/iconos/vitejs.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vite &nbsp;·&nbsp;
+<img src="perfil/iconos/git.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Git &nbsp;·&nbsp;
+<img src="perfil/iconos/docker.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Docker&nbsp;Compose &nbsp;·&nbsp;
+<img src="perfil/iconos/cloudflare.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Cloudflare&nbsp;Workers</p>
+
+## Proyectos
 
 - **[Entradazo](https://github.com/lu11zcb/ticketera-qr)** · Venta y validación de entradas QR de un solo uso. Las [reservas en PostgreSQL][reserva] evitan vender dos veces la última entrada. [Prueba de concurrencia][prueba].
 - **[Kusi](https://github.com/lu11zcb/Kusi)** · Plataforma educativa con un panel para que los docentes asignen actividades y una app Android para que los alumnos jueguen.
