@@ -9,7 +9,7 @@
 
 Soy **Luis Cucho**, estudiante de **Diseño y Desarrollo de Software** en **TECSUP**. Desarrollo aplicaciones web y Android, desde las APIs y bases de datos hasta las interfaces.
 
-En **La Casa de Quispe** desarrollé y desplegué un sistema de gestión que la crepería usa a diario. Construí los ocho módulos e integré el inventario y las compras con los pedidos de cocina y el cobro en caja. El sistema usa Java, Spring Boot, PostgreSQL y Vue, y está desplegado en Cloudflare.
+Escribo pruebas para comprobar cómo responden mis aplicaciones cuando algo falla o una operación se repite. También dejo instrucciones en los repositorios para que puedas ejecutar los proyectos y explorar el código.
 
 **[Ver mi portafolio](https://luis-cucho.vercel.app)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/luis-cucho/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/luiscb.once/)
 
