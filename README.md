@@ -7,9 +7,9 @@
 
 ## Sobre mí
 
-Soy **Luis Cucho**, estudiante de **Diseño y Desarrollo de Software** en **TECSUP**. Desarrollo aplicaciones web y Android, desde las APIs y bases de datos hasta las interfaces.
+Soy Luis Cucho, estudiante de Diseño y Desarrollo de Software en TECSUP. Desarrollo aplicaciones web y Android, y trabajo en el backend diseñando APIs y bases de datos.
 
-Soy paciente cuando algo se complica y me gusta entender el problema antes de tocar el código. En equipo, valoro que todos tengamos claro qué estamos construyendo y cómo encaja el trabajo de cada persona.
+Aquí comparto proyectos que hice durante la carrera y por mi cuenta. En mi portafolio puedes ver las pantallas y cómo se usa cada aplicación.
 
 **[Ver mi portafolio](https://luis-cucho.vercel.app)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/luis-cucho/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/luiscb.once/)
 
