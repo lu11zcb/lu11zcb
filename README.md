@@ -15,41 +15,42 @@ Mis proyectos abarcan educación, comercio, eventos, noticias y logística. En s
 
 ## Tecnologías
 
-<p><strong>Backend</strong><br>
+<p><strong>Lenguajes de programación</strong><br>
 <img src="perfil/iconos/java.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Java &nbsp;·&nbsp;
-<img src="perfil/iconos/spring.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Spring&nbsp;Boot &nbsp;·&nbsp;
 <img src="perfil/iconos/python.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Python &nbsp;·&nbsp;
-<img src="perfil/iconos/django.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Django&nbsp;REST&nbsp;Framework</p>
-
-<p><strong>Frontend</strong><br>
-<img src="perfil/iconos/typescript.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;TypeScript &nbsp;·&nbsp;
+<img src="perfil/iconos/php.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;PHP &nbsp;·&nbsp;
 <img src="perfil/iconos/javascript.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;JavaScript &nbsp;·&nbsp;
+<img src="perfil/iconos/typescript.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;TypeScript &nbsp;·&nbsp;
+<img src="perfil/iconos/kotlin.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Kotlin</p>
+
+<p><strong>Frameworks y bibliotecas</strong><br>
+<img src="perfil/iconos/spring.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Spring&nbsp;Boot &nbsp;·&nbsp;
+<img src="perfil/iconos/django.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Django &nbsp;·&nbsp;
+Django&nbsp;REST&nbsp;Framework &nbsp;·&nbsp;
+<img src="perfil/iconos/laravel.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Laravel &nbsp;·&nbsp;
 <img src="perfil/iconos/react.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;React &nbsp;·&nbsp;
 <img src="perfil/iconos/angular.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Angular &nbsp;·&nbsp;
+<img src="perfil/iconos/jetpackcompose.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Jetpack&nbsp;Compose</p>
+
+<p><strong>Fundamentos web</strong><br>
 <img src="perfil/iconos/html5.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;HTML &nbsp;·&nbsp;
 <img src="perfil/iconos/css3.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;CSS</p>
 
-<p><strong>Desarrollo Android</strong><br>
-<img src="perfil/iconos/kotlin.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Kotlin &nbsp;·&nbsp;
-<img src="perfil/iconos/jetpackcompose.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Jetpack&nbsp;Compose &nbsp;·&nbsp;
-Material 3 · StateFlow</p>
-
-<p><strong>Bases de datos</strong><br>
+<p><strong>Bases de datos y consultas</strong><br>
 SQL &nbsp;·&nbsp;
 <img src="perfil/iconos/postgresql.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;PostgreSQL &nbsp;·&nbsp;
 <img src="perfil/iconos/sqlite.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;SQLite &nbsp;·&nbsp;
 <img src="perfil/iconos/firebase.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Cloud&nbsp;Firestore</p>
 
-<p><strong>Pruebas</strong><br>
-<img src="perfil/iconos/junit.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;JUnit &nbsp;·&nbsp;
-<img src="perfil/iconos/vitest.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vitest &nbsp;·&nbsp;
-Testcontainers</p>
-
 <p><strong>Herramientas y despliegue</strong><br>
-<img src="perfil/iconos/vitejs.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vite &nbsp;·&nbsp;
 <img src="perfil/iconos/git.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Git &nbsp;·&nbsp;
 <img src="perfil/iconos/docker.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Docker&nbsp;Compose &nbsp;·&nbsp;
 <img src="perfil/iconos/cloudflare.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Cloudflare&nbsp;Workers</p>
+
+<p><strong>Pruebas</strong><br>
+<img src="perfil/iconos/junit.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;JUnit &nbsp;·&nbsp;
+Testcontainers &nbsp;·&nbsp;
+<img src="perfil/iconos/vitest.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vitest</p>
 
 ## Proyectos
 
