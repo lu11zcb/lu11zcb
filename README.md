@@ -1,43 +1,57 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="perfil/noche-fija.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="perfil/hielo-fija.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="perfil/noche.svg">
-  <img src="perfil/hielo.svg" width="1200" alt="Luis Cucho · Diseño y desarrollo de software. Nieve sobre una cordillera y un lago.">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="perfil/cordillera-noche-fija.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="perfil/cordillera-hielo-fija.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="perfil/cordillera-noche.svg">
+  <img src="perfil/cordillera-hielo.svg" width="1200" alt="Luis Cucho · APIs, web y Android. Cordillera nevada al fondo.">
 </picture>
 
-## Sobre mí
+Diseño APIs, modelo bases de datos y desarrollo interfaces para web y Android.
 
-Hola, soy **Luis Cucho**. Mi formación es en **Diseño y Desarrollo de Software** y el área que más me gusta es el **backend**.
+**[Ver mi portafolio](https://luis-cucho.vercel.app)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/luis-cucho/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/luiscb.once/)
 
-Cuando desarrollé [Entradazo](https://github.com/lu11zcb/ticketera-qr), quise comprobar qué pasaría si 50 personas intentaran comprar la última entrada a la vez. Implementé la reserva con una [operación atómica en PostgreSQL][reserva] y escribí una [prueba de concurrencia][prueba] para verificar que solo una pudiera comprarla.
+## Tecnologías
 
-También desarrollo interfaces web y aplicaciones para Android. En [Kusi](https://github.com/lu11zcb/Kusi), por ejemplo, los docentes preparan actividades en la web y los alumnos resuelven los juegos en el celular.
+<p><strong>Backend</strong><br>
+<img src="perfil/iconos/java.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Java &nbsp;·&nbsp;
+<img src="perfil/iconos/spring.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Spring&nbsp;Boot &nbsp;·&nbsp;
+<img src="perfil/iconos/python.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Python &nbsp;·&nbsp;
+<img src="perfil/iconos/django.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Django&nbsp;REST &nbsp;·&nbsp;
+<img src="perfil/iconos/cloudflare.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Cloudflare&nbsp;Workers</p>
 
-## Lenguajes y herramientas
+<p><strong>Frontend</strong><br>
+<img src="perfil/iconos/typescript.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;TypeScript &nbsp;·&nbsp;
+<img src="perfil/iconos/javascript.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;JavaScript &nbsp;·&nbsp;
+<img src="perfil/iconos/react.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;React &nbsp;·&nbsp;
+<img src="perfil/iconos/angular.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Angular &nbsp;·&nbsp;
+<img src="perfil/iconos/vitejs.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vite &nbsp;·&nbsp;
+<img src="perfil/iconos/html5.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;HTML &nbsp;·&nbsp;
+<img src="perfil/iconos/css3.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;CSS</p>
 
-<img align="right" src="perfil/escritorio.svg" width="39%" alt="Una laptop y un celular sobre el hielo">
+<p><strong>Android</strong><br>
+<img src="perfil/iconos/kotlin.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Kotlin &nbsp;·&nbsp;
+<img src="perfil/iconos/jetpackcompose.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Jetpack&nbsp;Compose &nbsp;·&nbsp;
+Material 3 · StateFlow</p>
 
-**Backend**<br>`Java` `Python` `TypeScript`<br>Spring Boot · Django REST Framework · Cloudflare Workers
+<p><strong>Datos</strong><br>
+<img src="perfil/iconos/postgresql.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;PostgreSQL &nbsp;·&nbsp;
+<img src="perfil/iconos/sqlite.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;SQLite &nbsp;·&nbsp;
+<img src="perfil/iconos/firebase.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Firestore &nbsp;·&nbsp;
+SQL</p>
 
-**Bases de datos**<br>`SQL`<br>PostgreSQL · SQLite · Firestore
+<p><strong>Pruebas y herramientas</strong><br>
+<img src="perfil/iconos/junit.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;JUnit &nbsp;·&nbsp;
+<img src="perfil/iconos/vitest.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Vitest &nbsp;·&nbsp;
+<img src="perfil/iconos/git.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Git &nbsp;·&nbsp;
+<img src="perfil/iconos/docker.svg" alt="" width="20" height="20" align="absmiddle">&nbsp;Docker&nbsp;Compose &nbsp;·&nbsp;
+Testcontainers</p>
 
-**Frontend**<br>`TypeScript` `JavaScript` `HTML` `CSS`<br>React · Angular · Vite
+## Proyectos destacados
 
-**Android**<br>`Kotlin`<br>Jetpack Compose · Material 3 · StateFlow
-
-**Pruebas y herramientas**<br>JUnit · Testcontainers · Vitest · Git · GitHub · Docker Compose
-
-## Otros proyectos
-
-**[Muebles Aliso](https://github.com/lu11zcb/muebles-aliso-tienda-3d)** · Una tienda con muebles en 3D. Si el cliente reintenta una compra ya registrada, [el servidor recupera el pedido original][pedido] para evitar duplicarlo.
-
-**[Titular](https://github.com/lu11zcb/titular-noticias-android)** · Un lector de noticias de medios peruanos. Como algunos medios vuelven a colocar notas antiguas en portada, [filtro las noticias por fecha e identificador][noticias].
-
-**[Shalom](https://github.com/lu11zcb/sistema-shalom)** · Un simulador de repartos en Lima. Usé [programación dinámica][rutas] para elegir qué paquetes caben en el camión y en qué orden visitar las paradas.
-
-## Contacto
-
-[Portafolio](https://luis-cucho.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/luis-cucho/) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/luiscb.once/) &nbsp; · &nbsp; [Mis repositorios](https://github.com/lu11zcb?tab=repositories)
+- **[Entradazo](https://github.com/lu11zcb/ticketera-qr)** · Venta y validación de entradas QR de un solo uso. Las [reservas en PostgreSQL][reserva] evitan vender dos veces la última entrada. [Prueba de concurrencia][prueba].
+- **[Kusi](https://github.com/lu11zcb/Kusi)** · Plataforma educativa con un panel para que los docentes asignen actividades y una app Android para que los alumnos jueguen.
+- **[Muebles Aliso](https://github.com/lu11zcb/muebles-aliso-tienda-3d)** · Tienda con catálogo interactivo en 3D y un [flujo de compra][pedido] que evita pedidos duplicados.
+- **[Titular](https://github.com/lu11zcb/titular-noticias-android)** · Lector de medios peruanos para Android con lectura sin conexión y [filtros por fecha e identificador][noticias].
+- **[Shalom](https://github.com/lu11zcb/sistema-shalom)** · Simulador de repartos que [optimiza la carga y el orden de las paradas][rutas].
 
 [reserva]: https://github.com/lu11zcb/ticketera-qr/blob/03504f1b7b3b191acbeda9269381a4c183d1b1c0/servicio-eventos/src/main/java/pe/entradazo/eventos/evento/ZonaRepositorio.java#L14-L22
 [prueba]: https://github.com/lu11zcb/ticketera-qr/blob/03504f1b7b3b191acbeda9269381a4c183d1b1c0/servicio-eventos/src/test/java/pe/entradazo/eventos/interno/ReservasInternasTest.java#L46-L76
