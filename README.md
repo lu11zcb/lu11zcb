@@ -9,7 +9,7 @@
   <tbody>
     <tr>
       <td>
-        <p>Hola, soy Luis. Estudio Diseño y Desarrollo de Software en TECSUP y ya desarrollo como full stack: lo que más disfruto es el backend, aunque también me encargo de la web y de apps Android. Cada vez integro más inteligencia artificial en lo que construyo, con agentes, RAG y servidores MCP. Soy curioso: si algo funciona quiero saber por qué, y si no funciona, con más razón.</p>
+        <p>Hola, soy Luis. Estudio Diseño y Desarrollo de Software y ya desarrollo como full stack: hago aplicaciones web y apps Android completas, desde la base de datos y el backend hasta la pantalla. Cada vez integro más inteligencia artificial en lo que construyo, con agentes, RAG y servidores MCP. Soy curioso: si algo funciona quiero saber por qué, y si no funciona, con más razón.</p>
         <p>En cada proyecto cuido las buenas prácticas: que el código se entienda, que tenga pruebas, cambios pequeños y ordenados en Git, y la seguridad desde el inicio. Me gusta que lo que hago sea fácil de usar y no muy cargado, que uno entre y sepa qué hacer, y lo sigo mejorando con lo que voy aprendiendo.</p>
       </td>
     </tr>
