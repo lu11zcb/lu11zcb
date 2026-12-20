@@ -9,8 +9,8 @@
   <tbody>
     <tr>
       <td>
-        <p>Hola, soy estudiante de Diseño y Desarrollo de Software, me gusta la tecnología y saber cómo funcionan las cosas, soy curioso, si algo funciona quiero saber por qué, y si no funciona, con más razón. Cada día reviso qué salió nuevo y trato de estar atento a lo que cambia, herramientas, conceptos, formas de trabajar, porque esto avanza rápido y uno se adapta o se pierde en el camino.</p>
-        <p>Hago proyectos web y para Android, ahí uso lo nuevo que voy aprendiendo y cuido las buenas prácticas, que el código se entienda, que tenga pruebas, cambios pequeños y ordenados en Git, y la seguridad desde el inicio. Me gusta que lo que hago sea fácil de usar, atractivo y no muy cargado, que uno entre y sepa qué hacer, y después lo sigo mejorando con lo que aprendo.</p>
+        <p>Hola, soy Luis. Estudio Diseño y Desarrollo de Software en TECSUP y ya desarrollo como full stack: lo que más disfruto es el backend, aunque también me encargo de la web y de apps Android. Cada vez integro más inteligencia artificial en lo que construyo, con agentes, RAG y servidores MCP. Soy curioso: si algo funciona quiero saber por qué, y si no funciona, con más razón.</p>
+        <p>En cada proyecto cuido las buenas prácticas: que el código se entienda, que tenga pruebas, cambios pequeños y ordenados en Git, y la seguridad desde el inicio. Me gusta que lo que hago sea fácil de usar y no muy cargado, que uno entre y sepa qué hacer, y lo sigo mejorando con lo que voy aprendiendo.</p>
       </td>
     </tr>
   </tbody>
