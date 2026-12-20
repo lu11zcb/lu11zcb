@@ -41,24 +41,16 @@
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/javascript-oscuro.svg"><img src="perfil/etiquetas/javascript-claro.svg" height="36" align="absmiddle" alt="JavaScript"></picture>
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/typescript-oscuro.svg"><img src="perfil/etiquetas/typescript-claro.svg" height="36" align="absmiddle" alt="TypeScript"></picture>
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/kotlin-oscuro.svg"><img src="perfil/etiquetas/kotlin-claro.svg" height="36" align="absmiddle" alt="Kotlin"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/sql-oscuro.svg"><img src="perfil/etiquetas/sql-claro.svg" height="36" align="absmiddle" alt="SQL"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/html-oscuro.svg"><img src="perfil/etiquetas/html-claro.svg" height="36" align="absmiddle" alt="HTML"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/css-oscuro.svg"><img src="perfil/etiquetas/css-claro.svg" height="36" align="absmiddle" alt="CSS"></picture>
       </td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <th align="left" width="23%" nowrap><picture><source media="(prefers-color-scheme: dark)" srcset="perfil/letras/frameworks-y-librerias-oscuro.svg"><img src="perfil/letras/frameworks-y-librerias-claro.svg" alt="Frameworks y librerías"></picture>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      <th align="left" width="23%" nowrap><picture><source media="(prefers-color-scheme: dark)" srcset="perfil/letras/backend-oscuro.svg"><img src="perfil/letras/backend-claro.svg" alt="Backend"></picture>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
       <td width="77%">
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/spring-boot-oscuro.svg"><img src="perfil/etiquetas/spring-boot-claro.svg" height="36" align="absmiddle" alt="Spring Boot"></picture>
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/django-oscuro.svg"><img src="perfil/etiquetas/django-claro.svg" height="36" align="absmiddle" alt="Django"></picture>
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/laravel-oscuro.svg"><img src="perfil/etiquetas/laravel-claro.svg" height="36" align="absmiddle" alt="Laravel"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/react-oscuro.svg"><img src="perfil/etiquetas/react-claro.svg" height="36" align="absmiddle" alt="React"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/angular-oscuro.svg"><img src="perfil/etiquetas/angular-claro.svg" height="36" align="absmiddle" alt="Angular"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/vue-oscuro.svg"><img src="perfil/etiquetas/vue-claro.svg" height="36" align="absmiddle" alt="Vue"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/bootstrap-oscuro.svg"><img src="perfil/etiquetas/bootstrap-claro.svg" height="36" align="absmiddle" alt="Bootstrap"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/jetpack-compose-oscuro.svg"><img src="perfil/etiquetas/jetpack-compose-claro.svg" height="36" align="absmiddle" alt="Jetpack Compose"></picture>
       </td>
     </tr>
   </tbody>
@@ -66,6 +58,7 @@
     <tr>
       <th align="left" width="23%" nowrap><picture><source media="(prefers-color-scheme: dark)" srcset="perfil/letras/bases-de-datos-oscuro.svg"><img src="perfil/letras/bases-de-datos-claro.svg" alt="Bases de datos"></picture>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
       <td width="77%">
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/sql-oscuro.svg"><img src="perfil/etiquetas/sql-claro.svg" height="36" align="absmiddle" alt="SQL"></picture>
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/postgresql-oscuro.svg"><img src="perfil/etiquetas/postgresql-claro.svg" height="36" align="absmiddle" alt="PostgreSQL"></picture>
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/sqlite-oscuro.svg"><img src="perfil/etiquetas/sqlite-claro.svg" height="36" align="absmiddle" alt="SQLite"></picture>
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/oracle-database-oscuro.svg"><img src="perfil/etiquetas/oracle-database-claro.svg" height="36" align="absmiddle" alt="Oracle Database"></picture>
@@ -76,22 +69,44 @@
   </tbody>
   <tbody>
     <tr>
-      <th align="left" width="23%" nowrap><picture><source media="(prefers-color-scheme: dark)" srcset="perfil/letras/herramientas-y-pruebas-oscuro.svg"><img src="perfil/letras/herramientas-y-pruebas-claro.svg" alt="Herramientas y pruebas"></picture>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      <th align="left" width="23%" nowrap><picture><source media="(prefers-color-scheme: dark)" srcset="perfil/letras/frontend-oscuro.svg"><img src="perfil/letras/frontend-claro.svg" alt="Frontend"></picture>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
       <td width="77%">
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/git-oscuro.svg"><img src="perfil/etiquetas/git-claro.svg" height="36" align="absmiddle" alt="Git"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/docker-compose-oscuro.svg"><img src="perfil/etiquetas/docker-compose-claro.svg" height="36" align="absmiddle" alt="Docker Compose"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/junit-oscuro.svg"><img src="perfil/etiquetas/junit-claro.svg" height="36" align="absmiddle" alt="JUnit"></picture>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/vitest-oscuro.svg"><img src="perfil/etiquetas/vitest-claro.svg" height="36" align="absmiddle" alt="Vitest"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/html-oscuro.svg"><img src="perfil/etiquetas/html-claro.svg" height="36" align="absmiddle" alt="HTML"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/css-oscuro.svg"><img src="perfil/etiquetas/css-claro.svg" height="36" align="absmiddle" alt="CSS"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/react-oscuro.svg"><img src="perfil/etiquetas/react-claro.svg" height="36" align="absmiddle" alt="React"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/angular-oscuro.svg"><img src="perfil/etiquetas/angular-claro.svg" height="36" align="absmiddle" alt="Angular"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/vue-oscuro.svg"><img src="perfil/etiquetas/vue-claro.svg" height="36" align="absmiddle" alt="Vue"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/bootstrap-oscuro.svg"><img src="perfil/etiquetas/bootstrap-claro.svg" height="36" align="absmiddle" alt="Bootstrap"></picture>
       </td>
     </tr>
   </tbody>
   <tbody>
     <tr>
-      <th align="left" width="23%" nowrap><picture><source media="(prefers-color-scheme: dark)" srcset="perfil/letras/despliegue-oscuro.svg"><img src="perfil/letras/despliegue-claro.svg" alt="Despliegue"></picture>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      <th align="left" width="23%" nowrap><picture><source media="(prefers-color-scheme: dark)" srcset="perfil/letras/movil-oscuro.svg"><img src="perfil/letras/movil-claro.svg" alt="Móvil"></picture>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
       <td width="77%">
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/android-oscuro.svg"><img src="perfil/etiquetas/android-claro.svg" height="36" align="absmiddle" alt="Android"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/jetpack-compose-oscuro.svg"><img src="perfil/etiquetas/jetpack-compose-claro.svg" height="36" align="absmiddle" alt="Jetpack Compose"></picture>
+      </td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th align="left" width="23%" nowrap><picture><source media="(prefers-color-scheme: dark)" srcset="perfil/letras/herramientas-y-despliegue-oscuro.svg"><img src="perfil/letras/herramientas-y-despliegue-claro.svg" alt="Herramientas y despliegue"></picture>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      <td width="77%">
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/git-oscuro.svg"><img src="perfil/etiquetas/git-claro.svg" height="36" align="absmiddle" alt="Git"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/docker-compose-oscuro.svg"><img src="perfil/etiquetas/docker-compose-claro.svg" height="36" align="absmiddle" alt="Docker Compose"></picture>
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/cloudflare-workers-oscuro.svg"><img src="perfil/etiquetas/cloudflare-workers-claro.svg" height="36" align="absmiddle" alt="Cloudflare Workers"></picture>
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/vercel-oscuro.svg"><img src="perfil/etiquetas/vercel-claro.svg" height="36" align="absmiddle" alt="Vercel"></picture>
         <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/infinityfree-oscuro.svg"><img src="perfil/etiquetas/infinityfree-claro.svg" height="36" align="absmiddle" alt="InfinityFree"></picture>
+      </td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <th align="left" width="23%" nowrap><picture><source media="(prefers-color-scheme: dark)" srcset="perfil/letras/pruebas-oscuro.svg"><img src="perfil/letras/pruebas-claro.svg" alt="Pruebas"></picture>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
+      <td width="77%">
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/junit-oscuro.svg"><img src="perfil/etiquetas/junit-claro.svg" height="36" align="absmiddle" alt="JUnit"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="perfil/etiquetas/vitest-oscuro.svg"><img src="perfil/etiquetas/vitest-claro.svg" height="36" align="absmiddle" alt="Vitest"></picture>
       </td>
     </tr>
   </tbody>
