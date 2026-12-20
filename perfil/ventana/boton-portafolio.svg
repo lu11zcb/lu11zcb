@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="30" viewBox="0 0 105 30">
+  <path fill="#6D28D9" d="M0 0h105v30H0z"/>
+  <path fill="#B79CFA" d="M0 0h105l-2 2H2v26l-2 2z"/>
+  <path fill="#3B1180" d="M105 30H0l2-2h101V2l2-2z"/>
+  <g transform="translate(9 8) scale(0.5833)"><g fill="none" stroke="#FFFFFF" stroke-width="2"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g></g>
+  <text x="29" y="19.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#FFFFFF" textLength="66.0" lengthAdjust="spacing">Portafolio</text>
+</svg>

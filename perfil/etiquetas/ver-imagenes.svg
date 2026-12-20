@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="119" height="30" viewBox="0 0 119 30">
+  <path fill="#6D28D9" d="M0 0h119v30H0z"/>
+  <path fill="#B79CFA" d="M0 0h119l-2 2H2v26l-2 2z"/>
+  <path fill="#3B1180" d="M119 30H0l2-2h115V2l2-2z"/>
+  <g transform="translate(9 8) scale(0.5833)"><path d="M2 4h20v16H2zM2 17l6-6 5 5 3-3 6 5" fill="none" stroke="#FFFFFF" stroke-width="2"/><path fill="#FFFFFF" d="M14 7h3v3h-3z"/></g>
+  <text x="29" y="19.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#FFFFFF" textLength="79.2" lengthAdjust="spacing">Ver imágenes</text>
+</svg>

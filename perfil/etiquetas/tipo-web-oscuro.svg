@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="53" height="32" viewBox="0 -2 53 32">
+  <g shape-rendering="crispEdges"><path fill="#5F4B9E" d="M2 0h49v2H2zM0 2h2v23H0zM51 2h2v23h-2z"/><path fill="#A78BFA" d="M2 25h49v3H2z"/></g>
+  <svg x="7" y="6.5" width="14" height="14" viewBox="0 0 24 24"><g fill="none" stroke="#C4B5FD" stroke-width="2"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g></svg>
+  <text x="27" y="17.6" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#F0F6FC" textLength="19.8" lengthAdjust="spacing">Web</text>
+</svg>
